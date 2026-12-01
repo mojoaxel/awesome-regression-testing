@@ -128,6 +128,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Vidiff](https://vidiff.com) - Cloud-based visual regression testing across stages.
 - [Visual Knight](https://visual-knight.io/) - Cloud-based visual testing platform with realtime results for testing tools.
 - [Visual Regression Tracker](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker) - Open Source selfhosted service for visual regression testing
+- [VisualCI](https://visualci.com) - Visual and snapshot testing for PDFs, screenshots and JSON/HTML/text snapshots; coding agents review changes over MCP. Open source (Apache-2.0), hosted or self-hosted.
 - [VisWiz.io](https://www.viswiz.io) - Flexible visual regression testing service.
 - [VRTs - Visual Regression Tests](https://bleech.de/en/products/visual-regression-tests/) – WordPress plugin auto-updating screenshots on content updates, preventing false positives.
 - [Wopee.io](https://wopee.io) - Autonomous visual regression testing platform with AI-powered test agents. Integrates with Playwright, Cypress, and Robot Framework.
