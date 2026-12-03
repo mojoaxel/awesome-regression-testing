@@ -130,7 +130,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Visual Regression Tracker](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker) - Open Source selfhosted service for visual regression testing
 - [VisWiz.io](https://www.viswiz.io) - Flexible visual regression testing service.
 - [VRTs - Visual Regression Tests](https://bleech.de/en/products/visual-regression-tests/) – WordPress plugin auto-updating screenshots on content updates, preventing false positives.
-- [Wopee.io](https://wopee.io) - Autonomous visual regression testing platform with AI-powered test agents. Integrates with Playwright, Cypress, and Robot Framework.
+- [Wopee.io](https://wopee.io/?utm_source=awesome-regression-testing&utm_medium=referral&utm_campaign=directories-2026-12) - AI testing agent for web apps with built-in visual regression testing. Visual testing SDKs for Playwright, Cypress, WebdriverIO and Robot Framework, an MCP server, and Playwright code for passing tests.
 
 ## Blog posts  (a-z↓)
 
