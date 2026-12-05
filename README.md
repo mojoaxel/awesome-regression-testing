@@ -114,6 +114,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [PageBolt](https://pagebolt.dev) - Screenshot, video recording, PDF, and page inspection API with device emulation, ad blocking, and cookie banner removal.
 - [percy.io](https://percy.io) - Continuous visual reviews for web apps.
 - [Pixeleye](https://pixeleye.io/home) - Open-source, multi-browser visual review and testing platform with the option to self-host. It has first-class support for Storybook, Cypress, Playwright & Puppeteer. 
+- [Plainprobe Website Screenshot Monitor](https://apify.com/plainprobe/website-screenshot-monitor) - Hosted screenshot service with a monitor mode that compares each capture to a stored baseline and reports changed pixels, a highlighted diff image and changed text lines. Paid per screenshot.
 - [Preflight: Cypress Recorder](https://cypress.preflight.com) - Create AI-powered Cypress Tests/POM models in your browser and automate Email & Visual testing for Cypress.
 - [Preflight](https://preflight.com) - Easiest Visual regression testing and Automated Web Testing tool. (Limited) free use.
 - [Reflect](https://reflect.run) - Visual regression testing and test automation tool.
