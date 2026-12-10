@@ -70,6 +70,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Nightmare](https://github.com/segmentio/nightmare) - High-level browser automation library based on Electron.
 - [Nightwatch](https://github.com/nightwatchjs/nightwatch) - Automated testing and continuous integration framework based on Node.js and using the Webdriver protocol.
 - [OSnap](https://github.com/eWert-Online/osnap) - The speedy and easy to use Snapshot Testing tool for your project (1200 snapshots will run in under 3 minutes).
+- [paprika3d](https://paprika3d.com) - Headless Chrome visual regression, mesh visibility, stepped-clock playtesting, and frame-time profiling tool (CLI & MCP server) for Three.js, React Three Fiber, and WebGL pages.
 - [Playwright](https://github.com/microsoft/playwright) - Node library to automate Chromium, Firefox and WebKit with a single API.
 - [Protractor](https://github.com/angular/protractor) - E2E test framework for Angular apps.
 - [Puppeteer](https://github.com/GoogleChrome/puppeteer) - Headless Google Chrome Node API.
@@ -88,7 +89,6 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [Wendigo](https://github.com/angrykoala/wendigo) - Test-oriented browser automation library based on Puppeteer.
 - [Wraith](https://github.com/BBC-News/wraith) - Easy to use ruby tool with docker support.
 - [Zombie.js](http://zombie.js.org/) - Insanely fast, headless full-stack testing using Node.js.
-
 ## Online services (a-z↓)
 
 - [applitools](https://applitools.com) - Cloud base visual tests.
