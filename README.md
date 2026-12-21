@@ -134,6 +134,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 
 ## Blog posts  (a-z↓)
 
+- [AI Testing Guide: Visual Regression Testing, 7 Changes We Tested](https://aitestingguide.com/visual-regression-testing/) - Playwright screenshot tests run against 7 UI changes, showing which settings missed real bugs.
 - [Angela Riggs: Visual Regression Testing with BackstopJS](https://www.metaltoad.com/blog/visual-regression-testing-backstopjs) - Tutorial using BackstopJS.
 - [Automated screenshot comparison tests with headless Chrome, Puppeteer and Pixelmatch, in Bitbucket pipeline](https://jakobzanker.de/blog/automated-screenshot-comparison-test-with-headless-chrome-in-bitbucket-pipeline/)
 - [Automatic visual diffing with Puppeteer](https://meowni.ca/posts/2017-puppeteer-tests/)
