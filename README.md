@@ -91,6 +91,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 
 ## Online services (a-z↓)
 
+- [12happy](https://www.12hpy.com/visual-monitoring) - Monitoring for live pages after release, not a test tool for builds. Compares scheduled screenshots with a reference you approve. Visual monitors need a paid plan.
 - [applitools](https://applitools.com) - Cloud base visual tests.
 - [Argos](https://argos-ci.com) - The open source visual testing platform for modern engineering teams.
 - [Axcept](https://axcept.io) - Testing for the whole team. Up to 100 tests in parallel. Endpoint Mocking. Code Coverage. 
